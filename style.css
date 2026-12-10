@@ -6,21 +6,36 @@
 
 .caja1{
     margin: 2em;
+    padding: 1em;
     display: grid;
-    width: 35%;
-    height: 30%;
+    width: 15em;
     grid-template-columns: repeat(3,1fr);
-    grid-template-rows: 1fr 2fr ;
+    grid-template-rows: 1fr 3fr ;
     gap: 0.15em;
+    background-color: rgb(162, 221, 221);
+    border: 5px outset rgb(92, 92, 92);
+    border-radius: 12px;
 }
 
 .titulo{
-    padding-top: 1.5em;
-    text-align: center;
+    padding-top: 0.5em;
+    margin-left: 1em;
     grid-column: 2/3;
     width: 10.5em;
+    height: 3.5em;
+    background-color: rgb(211, 89, 89);
+    border: 3px groove black;
+    border-radius: 12px;
 }
 
 .formulario{
+    padding: 0.5em;
     grid-column: 2/3;
+    border: 3px groove black;
+    border-radius: 12px;
+}
+.formulario form{
+    display: flex;
+    flex-direction: column;
+    justify-items: space-between;
 }

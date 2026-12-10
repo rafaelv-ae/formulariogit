@@ -11,23 +11,26 @@
             <div class="titulo"><h1>Formulario</h1></div>
             <div class="formulario"> 
                 <form>
-                    <label>Nombre:
+                    <label id="name">Nombre:
                         <input type="text" id="nombre">
                     </label>
-                    <label>Apellido:
+                    <label id="apell">Apellido:
                         <input type="text" id="apellidos">
                     </label>
-                    <label>Email:
+                    <label id="mail">Email:
                         <input type="mail" id="apellidos">
                     </label>
-                    <select id="provincias" name="provincias">
+                    <label id="prov">
+                        Provincia: 
+                        <select id="provincias" name="provincias">
                         <option value="Pontevedra">Pontevedra</option>
                         <option value="A Coruña">A Coruña</option>
                         <option value="Lugo">Lugo</option>
                         <option value="Ourense">Ourense</option>
                     </select>
+                    </label>
                     <br>
-                    <label> Genero: 
+                    <label id="genre"> Genero: 
                         Hombre
                         <input type="radio" id="hombre">
                         Mujer
