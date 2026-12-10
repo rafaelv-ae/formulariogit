@@ -3,9 +3,34 @@
     <head>
         <meta charset="utf-8">
         <link rel="stylesheet" href="./style.css">
+        <link rel="icon" type="image/png" sizes="32x32" href="./favicon.ico">
         <title>Formulario Git</title>
     </head>
     <body>
-
+        <div class="titulo"><h1>Formulario</h1></div>
+        <div class="formulario"> 
+            <form>
+                <label>Nombre:
+                    <input type="text" id="nombre">
+                </label>
+                <label>Apellido:
+                    <input type="text" id="apellidos">
+                </label>
+                <label>Email:
+                    <input type="mail" id="apellidos">
+                </label>
+                <select id="provincias" name="provincias">
+                    <option value="Pontevedra">Pontevedra</option>
+                    <option value="A Coruña">Pontevedra</option>
+                    <option value="Lugo">Pontevedra</option>
+                    <option value="Ourense">Pontevedra</option>
+                </select>
+                <label> Genero: 
+                    <input type="radio" id="hombre">
+                    <input type="radio" id="mujer">
+                </label>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
     </body>
 </html>
