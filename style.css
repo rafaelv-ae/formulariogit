@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.caja1{
+    margin: 2em;
+    display: grid;
+    width: 35%;
+    height: 30%;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr 2fr ;
+    gap: 0.15em;
+}
+
+.titulo{
+    padding-top: 1.5em;
+    text-align: center;
+    grid-column: 2/3;
+    width: 10.5em;
+}
+
+.formulario{
+    grid-column: 2/3;
+}
