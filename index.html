@@ -11,19 +11,19 @@
             <div class="titulo"><h1>Formulario</h1></div>
             <div class="formulario"> 
                 <form>
-                    <label for="name">Nombre:
+                    <label class="nm" for="name">Nombre:
                         <input type="text" id="nombre">
                     </label>
-                    <label for="apell1">Primer Apellido:
+                    <label class="ap1" for="apell1">Primer Apellido:
                         <input type="text" id="apellido1">
                     </label>
-                    <label for="apell2">Segundo Apellido:
+                    <label class="ap2" for="apell2">Segundo Apellido:
                         <input type="text" id="apellido2">
                     </label>
-                    <label for="mail">Email:
+                    <label class="ml" for="mail">Email:
                         <input type="mail" id="apellidos">
                     </label>
-                    <label for="prov">
+                    <label class="pv" for="prov">
                         Provincia: 
                         <select id="provincias" name="provincias">
                         <option value="Pontevedra">Pontevedra</option>
@@ -33,11 +33,13 @@
                     </select>
                     </label>
                     <br>
-                    <label for="msg">Mensaje:</label>
-                    <textarea id="msg" name="Descripción" rows="4" placeholder="Descripcion...">
-                    </textarea>
+                    <label class="tx" for="msg">Mensaje:
+                        <textarea id="msg" name="Descripción" rows="4" placeholder="Descripcion...">
+                        </textarea>
+                    </label>
+                    
                     <br>
-                    <button type="submit">Enviar</button>
+                    <button class="bt" type="submit">Enviar</button>
                 </form>
             </div>
         </div>
